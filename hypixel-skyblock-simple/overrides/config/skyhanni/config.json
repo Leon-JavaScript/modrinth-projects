@@ -655,7 +655,7 @@
     },
     "widenConfig": false,
     "titlePosition": {
-      "x": 217,
+      "x": 106,
       "y": 160,
       "scale": 1.0,
       "centerX": false,
@@ -3736,9 +3736,9 @@
       }
     },
     "flare": {
-      "enabled": false,
-      "alertType": "CHAT",
-      "expireSound": false,
+      "enabled": true,
+      "alertType": "TITLE",
+      "expireSound": true,
       "warnWhenAboutToExpire": 5,
       "flashScreen": false,
       "flashColor": "0:153:159:0:5",
@@ -3748,15 +3748,15 @@
       "alertColor": "0:153:0:159:137",
       "sosColor": "0:153:159:0:5",
       "position": {
-        "x": 150,
-        "y": 200,
-        "scale": 1.0,
+        "x": 26,
+        "y": 33,
+        "scale": 1.3000001,
         "centerX": false,
         "centerY": true,
         "ignoreCustomScale": false
       },
       "showManaBuff": false,
-      "hideParticles": false
+      "hideParticles": true
     },
     "deployable": {
       "enabled": false,
@@ -5817,7 +5817,7 @@
       "stewHighlighter": true
     },
     "stonksAuction": {
-      "countdown": false,
+      "countdown": true,
       "oneMinuteWarning": true,
       "newRoundAlert": true,
       "countdownPosition": {

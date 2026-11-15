@@ -7,18 +7,18 @@
   "files": [
     {
       "downloads": [
-        "https://cdn.modrinth.com/data/axe0DxiW/versions/cwFiZZhd/aaron-mod-3.1.0%2B26.2.jar"
+        "https://cdn.modrinth.com/data/axe0DxiW/versions/vayZwBbH/aaron-mod-3.1.1%2B26.2.jar"
       ],
       "env": {
         "client": "required",
         "server": "unsupported"
       },
-      "fileSize": 2563366,
+      "fileSize": 2592973,
       "hashes": {
-        "sha1": "c24a4a9693f3f0720cee95bb67e672b57e0846c3",
-        "sha512": "e1fbac8745ddcecd89cf8adf118b4da2ef0fd71ae5d32868af59573c1748dc7ab078ce264026c0fe39c20cd59e25ade2f9019c377cb2f8ee3ef49ba320cb4f48"
+        "sha1": "353938c0c0078a11b66fdbccb4a4bd7a115e710e",
+        "sha512": "7eef93078064534782e710a2114d8672b29b816bd1954c1a0869dc6b75ef234f906ed880598920c74bfd956e84d3f6a122da0058db8ae9434964cedd84946508"
       },
-      "path": "mods/aaron-mod-3.1.0+26.2.jar"
+      "path": "mods/aaron-mod-3.1.1+26.2.jar"
     },
     {
       "downloads": [
@@ -127,33 +127,33 @@
     },
     {
       "downloads": [
-        "https://cdn.modrinth.com/data/NNAgCjsB/versions/uXe0pIaz/entityculling-fabric-1.11.3-mc26.2.jar"
+        "https://cdn.modrinth.com/data/NNAgCjsB/versions/kHxKicVG/entityculling-fabric-1.12.1-mc26.2.jar"
       ],
       "env": {
         "client": "required",
-        "server": "unsupported"
+        "server": "required"
       },
-      "fileSize": 1508596,
+      "fileSize": 1522257,
       "hashes": {
-        "sha1": "a2210d12bdeac78daf7bb2fdc6b5d85448642cdf",
-        "sha512": "18ca7ea525144dac9474a1b178eb21baf3dcfc182618811dfca535833faece3b4c74eb8ee026c95b6dbabd084b8b3075a51d319de512caedd24595d5dd10cd30"
+        "sha1": "d79658b6e729a4d22981342a5524ec9e6c420f3a",
+        "sha512": "a82e293698cc5ba47844bc0b2cef1c818352056fa0ef78eb4dc7fefce48c209f2c53bd0e321784bf736392d96fca5217a857bffe23c5f1932b862a7b833662af"
       },
-      "path": "mods/entityculling-fabric-1.11.3-mc26.2.jar"
+      "path": "mods/entityculling-fabric-1.12.1-mc26.2.jar"
     },
     {
       "downloads": [
-        "https://cdn.modrinth.com/data/k2ZPuTBm/versions/5eyWJzEn/Essential_1-5-1_fabric_26-2.jar"
+        "https://cdn.modrinth.com/data/k2ZPuTBm/versions/8NXblvQG/Essential_1-5-2_fabric_26-2.jar"
       ],
       "env": {
         "client": "required",
         "server": "unsupported"
       },
-      "fileSize": 52722857,
+      "fileSize": 52754771,
       "hashes": {
-        "sha1": "13671f0a6557905508a5d4f8d4376ffcf9b02eda",
-        "sha512": "5d195f434038a06b6b4f23536bfeaddf546add3a6ab6df43a16bac4800be4b54356a0524b104488fb3af6a87164f8d070a3e0235936c5a98187ee52afcee02f5"
+        "sha1": "469a6819d60846ba0297a3a65fcb99f4aa898a9e",
+        "sha512": "30a25d0dffef004291bdd17aa25a8956587fb9513d3f0d6507bbb3d760185898f48ed78d31e3ac75eb81bb3034e8a74ecd00a1dcc609a735ea8848e2698a5174"
       },
-      "path": "mods/Essential_1-5-1_fabric_26-2.jar"
+      "path": "mods/Essential_1-5-2_fabric_26-2.jar"
     },
     {
       "downloads": [
@@ -292,18 +292,18 @@
     },
     {
       "downloads": [
-        "https://cdn.modrinth.com/data/51shyZVL/versions/D5oVCouK/moreculling-fabric-26.2-1.8.1.jar"
+        "https://cdn.modrinth.com/data/51shyZVL/versions/Qc7V2eKG/moreculling-fabric-26.2-1.8.2.jar"
       ],
       "env": {
         "client": "required",
         "server": "unsupported"
       },
-      "fileSize": 363646,
+      "fileSize": 364112,
       "hashes": {
-        "sha1": "189d90ef598883df8197ea18b510dba21e69bac4",
-        "sha512": "9c331ba5f2ce9c322c41aa577f1029f3420d5507d0d942aadbb43fb9bd82e7da6f72e3a0b26c4ad96394669a99a7feb512b5119b3095fde2e0a437bf68c08b40"
+        "sha1": "0c84eb55036d82e34b329658c481fd8b84c6f0e1",
+        "sha512": "7447bc7f269fdfee917ad99fa93d81db86f9b3379c7098e1172fda8a443e09aa4cfd68074a33f57cf40ea7d44135e74882b6b1a1ec9c8a9cd3e0e8d4ca64ca56"
       },
-      "path": "mods/moreculling-fabric-26.2-1.8.1.jar"
+      "path": "mods/moreculling-fabric-26.2-1.8.2.jar"
     },
     {
       "downloads": [
@@ -427,18 +427,18 @@
     },
     {
       "downloads": [
-        "https://cdn.modrinth.com/data/8yqXwFLl/versions/i0l6DQfj/SkyBlockPv-1.9.2-26.2.jar"
+        "https://cdn.modrinth.com/data/8yqXwFLl/versions/CZbywuPN/SkyBlockPv-1.10.0-26.2.jar"
       ],
       "env": {
         "client": "required",
         "server": "unsupported"
       },
-      "fileSize": 10472684,
+      "fileSize": 11367144,
       "hashes": {
-        "sha1": "6a2077c3d6b8e596a8ff153495e5b2d9e72a048a",
-        "sha512": "aa45a8890ced005dafdd9878b20ce4f5c83a028ead49bf071763e39915854ab3cc22e0d3120eb9e0e6d98968604c4e0ea04455af3657e85b8728e5cb024f1bc9"
+        "sha1": "1af3624a3799c5d0a13a56d88ce5bf92ca6aef4a",
+        "sha512": "63176e7a5713ea280ca86e4fac62a86f1c78e36cc921f82240dac8b1bf4a85f8f12a544b38208e206a1cca8871a45f2a72f18736ec4909a2dce65b2b4e906287"
       },
-      "path": "mods/SkyBlockPv-1.9.2-26.2.jar"
+      "path": "mods/SkyBlockPv-1.10.0-26.2.jar"
     },
     {
       "downloads": [
@@ -592,16 +592,16 @@
     },
     {
       "downloads": [
-        "https://cdn.modrinth.com/data/FsSrime2/versions/1QCP3xdR/EssentialUI.zip"
+        "https://cdn.modrinth.com/data/FsSrime2/versions/EeuRSwMk/EssentialUI.zip"
       ],
       "env": {
         "client": "required",
         "server": "required"
       },
-      "fileSize": 93188,
+      "fileSize": 93207,
       "hashes": {
-        "sha1": "7b9dcbadf6d5b2467a7db306588800dc8f743c59",
-        "sha512": "fe97438023d9dbdc44d478afb26a748db3ce8dabafcb7415bc9233407a441daeebd1c5663b642751959ef14f955b95f76ceec84f17b7a8b018d898d175eb4374"
+        "sha1": "e34a00c8afbd70c120220aa2e3f1f24f035a6f19",
+        "sha512": "1768811e151875b112dce005962c2eca0f0992ccf496072aaa835f6756bbffd93941463d843871b6e29e18070161c7c4db318a7fe886252be3dfb5e96439efa7"
       },
       "path": "resourcepacks/EssentialUI.zip"
     },
@@ -652,22 +652,22 @@
     },
     {
       "downloads": [
-        "https://cdn.modrinth.com/data/eiWiefXD/versions/eGvoM94W/SkyBlock%20Legacy.zip"
+        "https://cdn.modrinth.com/data/eiWiefXD/versions/ihPd4oZU/SkyBlock%20Legacy.zip"
       ],
       "env": {
         "client": "required",
         "server": "required"
       },
-      "fileSize": 5383944,
+      "fileSize": 5397592,
       "hashes": {
-        "sha1": "e3e2071a25fb299ade280dfee3c537c52c138bc6",
-        "sha512": "adff60fbfa6a5d59facaccdf4e1a4aef050f7d973536360b03357490ffbac5232fcaac44ebc61b8edcbb7c092c24428390715fe40b6dd9f92a8e9324eefae470"
+        "sha1": "3888862ea7263d9ad1fde3a9d15ab1bb3d5c3914",
+        "sha512": "8412bb16efa8b2725da78eaf2d3ebf55dad57d1aa673f03f9111295bf02d8ba63eb13874b5ff8241db6588926a2d3fc6cfddd35330c2fa3ef60e92100296e9ea"
       },
       "path": "resourcepacks/SkyBlock Legacy.zip"
     }
   ],
   "dependencies": {
-    "fabric-loader": "0.20.2",
+    "fabric-loader": "0.20.1",
     "minecraft": "26.2"
   }
 }

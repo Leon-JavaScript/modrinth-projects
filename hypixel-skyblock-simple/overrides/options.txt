@@ -13,7 +13,7 @@ fovEffectScale:0.5
 darknessEffectScale:0.0
 glintSpeed:0.5
 glintStrength:0.75
-preferredGraphicsBackend:"default"
+preferredGraphicsBackend:"vulkan"
 graphicsPreset:"custom"
 prioritizeChunkUpdates:1
 fullscreen:false
