@@ -13,7 +13,7 @@ jobs:
       artifact_name: ${{ steps.project_info.outputs.artifact_name }}
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Extract project info from modrinth.index.json
         id: project_info
@@ -40,10 +40,10 @@ jobs:
           mv package.mrpack "artifacts/${{ steps.project_info.outputs.artifact_name }}"
 
       - name: Upload artifact
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: hypixel-skyblock-simple-mrpack
-          path: artifacts/
+          path: artifacts/package.mrpack
           retention-days: 1
 
   publish:
@@ -51,10 +51,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Download artifact
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: hypixel-skyblock-simple-mrpack
-          path: artifacts
+          path: artifacts/package.mrpack
+          digest-mismatch: error
 
       - name: Upload to Modrinth
         uses: Kira-NT/mc-publish@v3.3
