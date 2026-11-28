@@ -9,18 +9,34 @@ on:
         type: string
 
 jobs:
-  publish:
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
 
       - name: Create datapack zip
-        env:
-          VERSION: ${{ inputs.version }}
         run: |
           mkdir -p artifacts
-          zip -r "artifacts/wither_skeleton_skull_pity-${VERSION}.zip" pack.mcmeta data LICENSE.md
+          zip -r artifacts/wither_skeleton_skull_pity.zip . -i pack.mcmeta data LICENSE.md
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: wither-skeleton-skull-pity-datapack
+          path: artifacts/wither_skeleton_skull_pity.zip
+          retention-days: 1
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download artifact
+        uses: actions/download-artifact@v8
+        with:
+          name: wither-skeleton-skull-pity-datapack
+          path: artifacts/wither_skeleton_skull_pity-${{ inputs.version }}.zip
+          digest-mismatch: error
 
       - name: Upload to Modrinth
         uses: Kira-NT/mc-publish@v3.3
