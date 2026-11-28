@@ -1,4 +1,4 @@
-name: Publish Wither Skull Pity to Modrinth
+name: Publish Wither Skeleton Skull Pity to Modrinth
 
 on:
   workflow_dispatch:
