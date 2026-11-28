@@ -16,15 +16,16 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Create datapack zip
+        working-directory: wither-skeleton-skull-pity
         run: |
-          mkdir -p artifacts
-          zip -r artifacts/wither_skeleton_skull_pity.zip . -i pack.mcmeta data LICENSE.md
+          mkdir -p "$GITHUB_WORKSPACE/artifacts"
+          zip -r "$GITHUB_WORKSPACE/artifacts/wither_skeleton_skull_pity-${{ inputs.version }}.zip" pack.mcmeta data LICENSE.md
 
       - name: Upload artifact
         uses: actions/upload-artifact@v7
         with:
           name: wither-skeleton-skull-pity-datapack
-          path: artifacts/wither_skeleton_skull_pity.zip
+          path: artifacts/wither_skeleton_skull_pity-${{ inputs.version }}.zip
           retention-days: 1
 
   publish:
@@ -35,7 +36,7 @@ jobs:
         uses: actions/download-artifact@v8
         with:
           name: wither-skeleton-skull-pity-datapack
-          path: artifacts/wither_skeleton_skull_pity-${{ inputs.version }}.zip
+          path: artifacts
           digest-mismatch: error
 
       - name: Upload to Modrinth
