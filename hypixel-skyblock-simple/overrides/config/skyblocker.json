@@ -79,7 +79,7 @@
   "uiAndVisuals": {
     "swingOnAbilities": false,
     "nightVisionStrength": 100,
-    "compactorDeletorPreview": true,
+    "compactorDeletorPreview": false,
     "dontStripSkinAlphaValues": true,
     "backpackPreviewWithoutShift": false,
     "hideEmptyTooltips": true,
