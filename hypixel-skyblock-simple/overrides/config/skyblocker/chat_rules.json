@@ -1,6 +1,16 @@
 {
   "rules": [
     {
+      "name": "Leapfrog",
+      "enabled": true,
+      "partialMatch": false,
+      "regex": false,
+      "ignoreCase": true,
+      "filter": "You can only use the Leapfrog ability while on Foraging Islands!",
+      "locations": [],
+      "hideOriginalMessage": true
+    },
+    {
       "name": "Umberella",
       "enabled": true,
       "partialMatch": false,

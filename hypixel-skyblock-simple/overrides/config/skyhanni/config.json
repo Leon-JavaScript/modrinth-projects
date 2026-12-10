@@ -200,8 +200,8 @@
       "allChroma": false,
       "ignoreChat": false
     },
-    "keyBindOpen": -1,
-    "keyBindReset": 82,
+    "keyBindOpen": "key.keyboard.unknown",
+    "keyBindReset": "key.keyboard.r",
     "globalScale": 1.0,
     "timeFormat24h": false,
     "discordRPC": {
@@ -655,7 +655,7 @@
     },
     "widenConfig": false,
     "titlePosition": {
-      "x": 106,
+      "x": 217,
       "y": 160,
       "scale": 1.0,
       "centerX": false,
@@ -735,7 +735,7 @@
         "notifyInChat": true,
         "showOverName": true,
         "preventRefusing": true,
-        "bypassKey": 341,
+        "bypassKey": "key.keyboard.left.control",
         "drops": [
           "OVERGROWN_GRASS",
           "GREEN_BANDANA",
@@ -752,9 +752,9 @@
           "FAST_FOOD_BARN_SKIN",
           "JELLY_GREENHOUSE_SKIN"
         ],
-        "coinsPerCopperPrice": 9000,
+        "coinsPerCopperPrice": 2800,
         "preventRefusingCopper": true,
-        "preventAcceptingCopper": false,
+        "preventAcceptingCopper": true,
         "coinsLossThreshold": 150000,
         "preventRefusingLowLoss": false,
         "preventAcceptingHighLoss": true,
@@ -810,7 +810,7 @@
       "highlightStatus": "BOTH",
       "hypixelArrivedMessage": false,
       "hideChat": false,
-      "acceptHotkey": -1,
+      "acceptHotkey": "key.keyboard.unknown",
       "highlightVisitors": false,
       "blockInteracting": "DONT"
     },
@@ -1049,14 +1049,14 @@
       "fishingRod": false,
       "sunsGrasp": true,
       "excludeBarn": true,
-      "attack": 0,
-      "useItem": 1,
-      "left": 65,
-      "right": 68,
-      "forward": 87,
-      "back": 83,
-      "jump": 32,
-      "sneak": 340
+      "attack": "key.mouse.left",
+      "useItem": "key.mouse.right",
+      "left": "key.keyboard.left",
+      "right": "key.keyboard.right",
+      "forward": "key.keyboard.up",
+      "back": "key.keyboard.down",
+      "jump": "key.keyboard.space",
+      "sneak": "key.keyboard.left.shift"
     },
     "noBreakItems": [
       "FISHING_ROD",
@@ -1428,7 +1428,7 @@
           "ignoreCustomScale": false
         },
         "noPestTitle": false,
-        "teleportHotkey": -1,
+        "teleportHotkey": "key.keyboard.unknown",
         "alwaysTp": false,
         "backToGarden": false,
         "ignoreSinglePestPlots": false
@@ -1472,7 +1472,7 @@
         }
       },
       "pestTrap": {
-        "releaseHotkey": -1,
+        "releaseHotkey": "key.keyboard.unknown",
         "warningConfig": {
           "enabledWarnings": [],
           "warningDisplayType": "TITLE",
@@ -1639,7 +1639,7 @@
     },
     "tooltipTweak": {
       "compactToolTooltips": false,
-      "fortuneTooltipKeybind": 340,
+      "fortuneTooltipKeybind": "key.keyboard.left.shift",
       "cropTooltipFortune": "SHOW",
       "cropMilestoneTotalProgress": false
     },
@@ -1674,7 +1674,7 @@
         "KEYBIND",
         "TOOL"
       ],
-      "keybind": 78,
+      "keybind": "key.keyboard.n",
       "showGui": true,
       "chatMessage": true,
       "reducingPercent": 10.0,
@@ -1711,9 +1711,9 @@
     },
     "gardenCommands": {
       "warpCommands": false,
-      "homeHotkey": -1,
-      "sethomeHotkey": -1,
-      "barnHotkey": -1
+      "homeHotkey": "key.keyboard.unknown",
+      "sethomeHotkey": "key.keyboard.unknown",
+      "barnHotkey": "key.keyboard.unknown"
     },
     "atmosphericFilterDisplay": {
       "enabled": false,
@@ -1820,7 +1820,7 @@
     },
     "seeThroughWindow": {
       "seeThroughFarming": 100.0,
-      "keybind": -1
+      "keybind": "key.keyboard.unknown"
     },
     "farmingToolkit": {
       "replaceMenuIcons": true
@@ -1835,7 +1835,7 @@
       "centerY": true,
       "ignoreCustomScale": false
     },
-    "plotBorderKey": -1,
+    "plotBorderKey": "key.keyboard.unknown",
     "copyMilestoneData": false,
     "showLogBookStats": true,
     "logBookStatsPos": {
@@ -1887,7 +1887,7 @@
       "enabled": false,
       "hideComplete": true,
       "useHotkey": false,
-      "hotkey": -1,
+      "hotkey": "key.keyboard.unknown",
       "position": {
         "x": 10,
         "y": 10,
@@ -1958,7 +1958,7 @@
     "vanquisherShare": {
       "enabled": false,
       "instantShare": true,
-      "keybindSharing": 89,
+      "keybindSharing": "key.keyboard.y",
       "readGlobalChat": false
     }
   },
@@ -2313,7 +2313,7 @@
       "display": {
         "enabled": false,
         "whenToShow": "ALWAYS",
-        "keybind": -1,
+        "keybind": "key.keyboard.unknown",
         "requireArmor": false,
         "highlightNew": true,
         "extraSpace": 1,
@@ -2959,7 +2959,7 @@
           "lootedCorpse": false
         },
         "autoShareCorpses": false,
-        "shareCorpseKeybind": -1
+        "shareCorpseKeybind": "key.keyboard.unknown"
       },
       "corpseTracker": {
         "enabled": false,
@@ -3059,9 +3059,9 @@
       },
       "showLandmarks": true,
       "autoCommission": false,
-      "campfireKey": -1,
+      "campfireKey": "key.keyboard.unknown",
       "travelScroll": false,
-      "nextSpotHotkey": -1,
+      "nextSpotHotkey": "key.keyboard.unknown",
       "leftClickPigeon": true,
       "dynamicPathColor": true,
       "pathColor": "0:255:0:255:0",
@@ -3321,7 +3321,7 @@
         "centerY": true,
         "ignoreCustomScale": false
       },
-      "selectShardKeybind": -1
+      "selectShardKeybind": "key.keyboard.unknown"
     },
     "huntingProfitTracker": {
       "enabled": false,
@@ -3381,7 +3381,7 @@
         "color": "0:255:255:0:255"
       },
       "invisibug": {
-        "enabled": true,
+        "enabled": false,
         "color": "0:255:0:255:255"
       }
     },
@@ -3395,12 +3395,12 @@
       "ignoreCustomScale": false
     },
     "fusionKeybinds": {
-      "repeatFusionKeybind": -1,
-      "confirmFusionKeybind": -1
+      "repeatFusionKeybind": "key.keyboard.unknown",
+      "confirmFusionKeybind": "key.keyboard.unknown"
     },
     "huntrapMisclick": false,
     "shulkerFinder": false,
-    "nextShulkerKeybind": -1,
+    "nextShulkerKeybind": "key.keyboard.unknown",
     "fusionDisplay": false,
     "fusionDisplayPosition": {
       "x": 30,
@@ -3767,7 +3767,7 @@
         "UMBERELLA"
       ],
       "deployableReminder": {
-        "enabled": true,
+        "enabled": false,
         "warningTypes": [
           "SLAYER",
           "TROPHY_FISHING",
@@ -3828,7 +3828,7 @@
       },
       "croesusAllChestsOverlay": false,
       "croesusHighlight": false,
-      "keybind": -1,
+      "keybind": "key.keyboard.unknown",
       "croesusPosition": {
         "x": 107,
         "y": 141,
@@ -3912,26 +3912,12 @@
       }
     },
     "vampire": {
-      "ownBoss": {
-        "highlight": false,
+      "boss": {
+        "highlight": true,
         "highlightColor": "0:249:0:255:88",
-        "steakAlert": false,
-        "twinClawsTitle": false
+        "steakAlert": true,
+        "twinClawsTitle": true
       },
-      "othersBoss": {
-        "highlight": false,
-        "highlightColor": "0:249:0:255:88",
-        "steakAlert": false,
-        "twinClawsTitle": false
-      },
-      "coopBoss": {
-        "highlight": false,
-        "highlightColor": "0:249:0:255:88",
-        "coopMembers": "",
-        "steakAlert": false,
-        "twinClawsTitle": false
-      },
-      "withAlpha": 80,
       "changeColorWhenCanSteak": false,
       "steakColor": "0:255:255:0:88",
       "twinclawsDelay": 0,
@@ -3947,6 +3933,7 @@
       },
       "killerSpring": {
         "highlight": false,
+        "renderBeam": true,
         "color": "0:199:100:0:88",
         "showLines": false,
         "linesColor": "0:255:255:13:0",
@@ -4244,10 +4231,10 @@
       "spiritLeapKeybindConfig": {
         "enableKeybind": false,
         "showKeybindHint": false,
-        "keybindOption1": 49,
-        "keybindOption2": 50,
-        "keybindOption3": 51,
-        "keybindOption4": 52
+        "keybindOption1": "key.keyboard.1",
+        "keybindOption2": "key.keyboard.2",
+        "keybindOption3": "key.keyboard.3",
+        "keybindOption4": "key.keyboard.4"
       }
     },
     "springBootsNotification": false,
@@ -4282,7 +4269,7 @@
       "highlightAuctionsUnderbid": false,
       "underbidColor": "0:255:255:170:0",
       "autoCopyUnderbidPrice": false,
-      "copyUnderbidKeybind": -1,
+      "copyUnderbidKeybind": "key.keyboard.unknown",
       "openPriceWebsite": false,
       "auctionOutbid": false
     },
@@ -4454,13 +4441,13 @@
         "showNumbers": true,
         "hideMelodyTooltip": true,
         "harpKeybinds": {
-          "key1": 49,
-          "key2": 50,
-          "key3": 51,
-          "key4": 52,
-          "key5": 53,
-          "key6": 54,
-          "key7": 55
+          "key1": "key.keyboard.1",
+          "key2": "key.keyboard.2",
+          "key3": "key.keyboard.3",
+          "key4": "key.keyboard.4",
+          "key5": "key.keyboard.5",
+          "key6": "key.keyboard.6",
+          "key7": "key.keyboard.7"
         }
       },
       "tiaRelay": {
@@ -4546,7 +4533,7 @@
       "estimatedValue": true,
       "loadingText": true,
       "showTooltipOnlyKeybind": false,
-      "tooltipKeybind": 340,
+      "tooltipKeybind": "key.keyboard.left.shift",
       "showReiItems": true,
       "color": {
         "backgroundColor": "0:127:0:0:0",
@@ -4576,32 +4563,32 @@
       },
       "keybinds": {
         "slotKeybindsToggle": true,
-        "slot1": 49,
-        "slot2": 50,
-        "slot3": 51,
-        "slot4": 52,
-        "slot5": 53,
-        "slot6": 54,
-        "slot7": 55,
-        "slot8": 56,
-        "slot9": 57
+        "slot1": "key.keyboard.1",
+        "slot2": "key.keyboard.2",
+        "slot3": "key.keyboard.3",
+        "slot4": "key.keyboard.4",
+        "slot5": "key.keyboard.5",
+        "slot6": "key.keyboard.6",
+        "slot7": "key.keyboard.7",
+        "slot8": "key.keyboard.8",
+        "slot9": "key.keyboard.9"
       }
     },
     "customLoadout": {
       "keybinds": {
         "slotKeybindsToggle": false,
-        "slot1": 49,
-        "slot2": 50,
-        "slot3": 51,
-        "slot4": 52,
-        "slot5": 53,
-        "slot6": 54,
-        "slot7": 55,
-        "slot8": 56,
-        "slot9": 57,
-        "slot10": -1,
-        "slot11": -1,
-        "slot12": -1
+        "slot1": "key.keyboard.1",
+        "slot2": "key.keyboard.2",
+        "slot3": "key.keyboard.3",
+        "slot4": "key.keyboard.4",
+        "slot5": "key.keyboard.5",
+        "slot6": "key.keyboard.6",
+        "slot7": "key.keyboard.7",
+        "slot8": "key.keyboard.8",
+        "slot9": "key.keyboard.9",
+        "slot10": "key.keyboard.unknown",
+        "slot11": "key.keyboard.unknown",
+        "slot12": "key.keyboard.unknown"
       },
       "highlighting": {
         "enabled": true,
@@ -4662,13 +4649,13 @@
       },
       "keybinds": {
         "enabled": false,
-        "key1": 49,
-        "key2": 50,
-        "key3": 51,
-        "key4": 52,
-        "key5": 53,
-        "key6": 54,
-        "key7": 55
+        "key1": "key.keyboard.1",
+        "key2": "key.keyboard.2",
+        "key3": "key.keyboard.3",
+        "key4": "key.keyboard.4",
+        "key5": "key.keyboard.5",
+        "key6": "key.keyboard.6",
+        "key7": "key.keyboard.7"
       },
       "customReminder": {
         "enabled": false,
@@ -4831,12 +4818,12 @@
     "personalCompactor": {
       "enabled": false,
       "visibilityMode": "EXCEPT_KEYBIND",
-      "keybind": 340,
+      "keybind": "key.keyboard.left.shift",
       "showToggle": true
     },
     "focusMode": {
       "enabled": false,
-      "toggleKey": -1,
+      "toggleKey": "key.keyboard.unknown",
       "disableHint": false,
       "alwaysEnabled": false,
       "hideMenuItems": true
@@ -4887,7 +4874,7 @@
     "jacobFarmingContests": {
       "highlightRewards": false,
       "realTime": false,
-      "openOnElite": -1,
+      "openOnElite": "key.keyboard.unknown",
       "medalIcon": false,
       "finneganIcon": true
     },
@@ -4926,7 +4913,7 @@
     "estimatedItemValues": {
       "enabled": true,
       "showTooltip": false,
-      "hotkey": -1,
+      "hotkey": "key.keyboard.unknown",
       "alwaysEnabled": true,
       "hoverDelay": 500,
       "enchantmentsCap": 7,
@@ -4975,8 +4962,8 @@
       "bazaarGFS": false,
       "superCraftGFS": false,
       "defaultAmountGFS": 1,
-      "keybind": -1,
-      "compactorKeybind": -1
+      "keybind": "key.keyboard.unknown",
+      "compactorKeybind": "key.keyboard.unknown"
     },
     "pocketSackInASack": {
       "showOverlay": false,
@@ -4984,7 +4971,7 @@
     },
     "pageScrolling": {
       "enable": false,
-      "bypassKey": 340,
+      "bypassKey": "key.keyboard.left.shift",
       "invertBypass": false,
       "invertScroll": false
     },
@@ -5215,11 +5202,11 @@
       "renderSubGuesses": false,
       "clearOnWorldChange": false,
       "burrowNearestWarp": true,
-      "keyBindWarp": 91,
+      "keyBindWarp": "key.keyboard.left.bracket",
       "warpDistanceDifference": 10,
       "warpGuiPosition": {
-        "x": -260,
-        "y": 35,
+        "x": 300,
+        "y": 30,
         "scale": 2.6,
         "centerX": false,
         "centerY": true,
@@ -5235,7 +5222,7 @@
         "enabled": false,
         "focus": false,
         "instantShare": true,
-        "keyBindShare": 89,
+        "keyBindShare": "key.keyboard.y",
         "sound": {
           "name": "random.orb",
           "pitch": 1.0
@@ -5477,7 +5464,7 @@
           "dateTimeFormat": "RELATIVE",
           "showAllTime": true,
           "mealEggHover": true,
-          "toggleKeybind": -1,
+          "toggleKeybind": "key.keyboard.unknown",
           "specificInventories": [
             "NO_INVENTORY",
             "CHOCOLATE_FACTORY"
@@ -5802,7 +5789,8 @@
       "linesToDraw": [
         "TO_PIG",
         "TO_ORB"
-      ]
+      ],
+      "petWarning": true
     },
     "yearOfTheWitch": {
       "stewHelper": false,
@@ -5945,7 +5933,7 @@
     }
   },
   "chat": {
-    "peekChat": -1,
+    "peekChat": "key.keyboard.unknown",
     "filterType": {
       "powderMining": {
         "enabled": false,
@@ -6331,7 +6319,7 @@
         "skyblockGuide": false,
         "autoOpenWiki": false,
         "menuOpenWiki": false,
-        "wikiKeybind": -1
+        "wikiKeybind": "key.keyboard.unknown"
       },
       "reversePT": {
         "command": false,
@@ -6533,7 +6521,7 @@
       "mobDiedMessage": true,
       "warpToTrapper": false,
       "acceptQuest": false,
-      "keyBind": -1,
+      "keyBind": "key.keyboard.unknown",
       "cooldown": false,
       "readyTitle": false,
       "cooldownGui": false,
@@ -6827,11 +6815,12 @@
     },
     "transparentTooltips": false,
     "hideExCoopMembers": false,
-    "abiphoneAcceptKey": -1,
+    "abiphoneAcceptKey": "key.keyboard.unknown",
     "fixDoubleClicks": false,
     "fixColorParticles": false,
     "rainbowActionBar": false,
     "achievementMessages": true,
+    "mutedNarratorWarning": true,
     "muteStereoPants": true,
     "giftCleanDisplay": false
   },
@@ -6869,16 +6858,16 @@
       "showItemRarity": false,
       "showItemCategory": false,
       "showItemName": false,
-      "copyInternalName": -1,
-      "copyCosmeticsSkullData": -1,
+      "copyInternalName": "key.keyboard.unknown",
+      "copyCosmeticsSkullData": "key.keyboard.unknown",
       "showNpcPrice": false,
       "showBaseValues": false,
       "showCraftPrice": false,
       "showBZPrice": false,
       "showBinPrice": false,
       "showItemUuid": false,
-      "copyItemData": -1,
-      "copyItemDataCompressed": -1,
+      "copyItemData": "key.keyboard.unknown",
+      "copyItemDataCompressed": "key.keyboard.unknown",
       "copyRngMeter": false,
       "copyBestiaryData": false,
       "copySacksItems": false,
@@ -6888,7 +6877,7 @@
       "updateSource": "MODRINTH",
       "alwaysOutdated": false,
       "eventCounter": false,
-      "bypassAdvancedPlayerTabList": -1,
+      "bypassAdvancedPlayerTabList": "key.keyboard.unknown",
       "oreEventMessages": false,
       "powderMessages": false,
       "assumeMayor": "DISABLED",
@@ -6920,7 +6909,7 @@
         },
         "recencyWindow": 3,
         "maxListLength": 10,
-        "toggleKeybind": -1
+        "toggleKeybind": "key.keyboard.unknown"
       },
       "trackParticle": {
         "position": {
@@ -6933,7 +6922,7 @@
         },
         "recencyWindow": 3,
         "maxListLength": 10,
-        "toggleKeybind": -1
+        "toggleKeybind": "key.keyboard.unknown"
       }
     },
     "repoPattern": {
@@ -6944,11 +6933,11 @@
     "logExpiryTime": 14,
     "configBackupExpiryTime": 7,
     "chatHistoryLength": 100,
-    "showSlotNumberKey": -1,
+    "showSlotNumberKey": "key.keyboard.unknown",
     "worldEdit": false,
     "waypoint": {
-      "saveKey": -1,
-      "deleteKey": -1,
+      "saveKey": "key.keyboard.unknown",
+      "deleteKey": "key.keyboard.unknown",
       "showPlatformNumber": false,
       "parkourOutsideSB": false
     },
@@ -6999,23 +6988,23 @@
     "devTool": {
       "graph": {
         "enabled": false,
-        "placeKey": 70,
+        "placeKey": "key.keyboard.f",
         "autoSelectNode": false,
-        "selectKey": 2,
-        "selectRaycastKey": -1,
-        "connectKey": 67,
-        "exitKey": 268,
-        "editKey": 258,
-        "textKey": 89,
-        "dijkstraKey": 71,
-        "saveKey": 79,
-        "loadKey": 73,
-        "clearKey": 80,
-        "throughBlocksKey": 77,
-        "tutorialKey": 75,
-        "splitKey": -1,
-        "dissolveKey": -1,
-        "edgeCycle": 72,
+        "selectKey": "key.mouse.middle",
+        "selectRaycastKey": "key.keyboard.unknown",
+        "connectKey": "key.keyboard.c",
+        "exitKey": "key.keyboard.home",
+        "editKey": "key.keyboard.tab",
+        "textKey": "key.keyboard.y",
+        "dijkstraKey": "key.keyboard.g",
+        "saveKey": "key.keyboard.o",
+        "loadKey": "key.keyboard.i",
+        "clearKey": "key.keyboard.p",
+        "throughBlocksKey": "key.keyboard.m",
+        "tutorialKey": "key.keyboard.k",
+        "splitKey": "key.keyboard.unknown",
+        "dissolveKey": "key.keyboard.unknown",
+        "edgeCycle": "key.keyboard.h",
         "infoDisplay": {
           "x": 20,
           "y": 20,
@@ -7089,24 +7078,42 @@
   },
   "storage": {
     "hasPlayedBefore": true,
-    "visualWordsImported": false,
     "contestSendingAsked": false,
     "graphEditorTutorialAcknowledged": false,
     "harvestFeastStorage": {
       "harvestFeastSendingAsked": true,
-      "lastHarvestFeastSubmitYear": 519,
-      "lastHarvestFeastSubmitMonth": 9
+      "storedHarvestFeastData": {
+        "year": 531,
+        "month": 1,
+        "complete": true,
+        "current": [
+          "Carrot",
+          "Mushroom",
+          "Wheat",
+          "Wild Rose"
+        ],
+        "next": {
+          "Cactus": 1796904900,
+          "Cocoa Beans": 1796942100,
+          "Melon": 1796942100,
+          "Nether Wart": 1796904900,
+          "Potato": 1796904900,
+          "Pumpkin": 1796904900,
+          "Moonflower": 1796942100
+        },
+        "isGrandFeast": true
+      },
+      "lastHarvestFeastSubmitYear": 530,
+      "lastHarvestFeastSubmitMonth": 12
     },
     "trackerDisplayModes": {
       "Diana Profit Tracker": "MAYOR",
       "Mythological Creature Tracker": "MAYOR"
     },
-    "foundDianaBurrowLocations": [],
     "players": {},
     "blacklistedUsers": [],
     "reminders": {},
     "testRenderablePositions": {}
   },
-  "lastVersion": 149,
-  "lastMinecraftVersion": "26.2"
+  "lastVersion": 149
 }

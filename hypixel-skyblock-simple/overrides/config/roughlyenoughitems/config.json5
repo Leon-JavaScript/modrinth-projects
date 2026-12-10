@@ -195,7 +195,8 @@
 					"firmament:npc_shopping",
 					"roughlyenoughitems:plugins/information",
 					"minecraft:plugins/tag",
-					"skyblocker:skyblock_npc_shop"
+					"skyblocker:skyblock_npc_shop",
+					"skyblocker:skyblock_kat_upgrade"
 				],
 				"hiddenCategories": []
 			}
