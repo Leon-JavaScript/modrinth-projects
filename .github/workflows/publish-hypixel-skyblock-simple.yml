@@ -54,7 +54,7 @@ jobs:
         uses: actions/download-artifact@v8
         with:
           name: hypixel-skyblock-simple-mrpack
-          path: artifacts/package.mrpack
+          path: artifacts
           digest-mismatch: error
 
       - name: Upload to Modrinth
@@ -64,10 +64,10 @@ jobs:
           modrinth-id: ${{ vars.MODRINTH_HYPIXEL_ID }}
           name: '${{ needs.build.outputs.project_name }} ${{ needs.build.outputs.version }}'
           version: '${{ needs.build.outputs.version }}'
-          version-type: 'release'
-          loaders: |-
+          version-type: release
+          loaders: |
             fabric
-          game-versions: |-
+          game-versions: |
             ${{ needs.build.outputs.mc_version }}
           files: |
             ./artifacts/package.mrpack
