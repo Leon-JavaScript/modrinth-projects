@@ -5219,7 +5219,7 @@
       ],
       "petWarning": false,
       "rareMobsSharing": {
-        "enabled": false,
+        "enabled": true,
         "focus": false,
         "instantShare": true,
         "keyBindShare": "key.keyboard.y",
@@ -5230,13 +5230,13 @@
         "showDespawnTime": true,
         "globalChat": false,
         "shareMobToggles": {
-          "sphinx": true,
+          "sphinx": false,
           "minosInquisitor": true,
           "manticore": true,
           "kingMinos": true
         },
         "receiveMobToggles": {
-          "sphinx": true,
+          "sphinx": false,
           "minosInquisitor": true,
           "manticore": true,
           "kingMinos": true
