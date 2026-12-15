@@ -37,13 +37,13 @@ jobs:
           zip -r ../package.mrpack .
           cd ..
           mkdir -p artifacts
-          mv package.mrpack "artifacts/${{ steps.project_info.outputs.artifact_name }}"
+          mv package.mrpack "artifacts/package.mrpack"
 
       - name: Upload artifact
         uses: actions/upload-artifact@v7
         with:
           name: devclient-tools-mrpack
-          path: artifacts/${{ steps.project_info.outputs.artifact_name }}
+          path: artifacts/package.mrpack
           retention-days: 1
 
   publish:
