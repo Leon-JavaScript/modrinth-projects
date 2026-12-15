@@ -70,6 +70,6 @@ jobs:
           game-versions: |-
             ${{ needs.build.outputs.mc_version }}
           files: |
-            ./artifacts/${{ needs.build.outputs.artifact_name }}
+            ./artifacts/package.mrpack
           retry-attempts: 2
           retry-delay: 10000
