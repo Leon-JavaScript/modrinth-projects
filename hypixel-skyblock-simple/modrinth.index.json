@@ -1,7 +1,7 @@
 {
   "game": "minecraft",
   "formatVersion": 1,
-  "versionId": "26.7.1",
+  "versionId": "26.7.2",
   "name": "Hypixel Skyblock [Simple]",
   "summary": "",
   "files": [
@@ -82,18 +82,18 @@
     },
     {
       "downloads": [
-        "https://cdn.modrinth.com/data/9s6osm5g/versions/Nv3xnWXd/cloth-config-26.2.155.jar"
+        "https://cdn.modrinth.com/data/9s6osm5g/versions/22sdCgYy/cloth-config-26.2.171.jar"
       ],
       "env": {
         "client": "required",
         "server": "required"
       },
-      "fileSize": 1135186,
+      "fileSize": 1136028,
       "hashes": {
-        "sha1": "babcf16dbd15e09d326e21ffe85ab3f7d843ef9e",
-        "sha512": "37b1e402f0df5a383656e21a38ee18cdd15cb4ba3fb62fbeba82ef4b959a4479fc32718ac0d9d154a7d9104c5f7315bfa67dbeced0b8ff240b8039d4848d5df1"
+        "sha1": "e9783ed95ab0b152b3aa3df8751c102e664f8573",
+        "sha512": "b6c9b7dcf5775887d8416c7741372967a48bbad526ededd147e1814153893f8d9265d451023f543540719b6768a8c9d5ffba57abaccffb6fa12832a9bc5f9eb3"
       },
-      "path": "mods/cloth-config-26.2.155.jar"
+      "path": "mods/cloth-config-26.2.171.jar"
     },
     {
       "downloads": [
@@ -157,18 +157,18 @@
     },
     {
       "downloads": [
-        "https://cdn.modrinth.com/data/P7dR8mSH/versions/cSTVVyPF/fabric-api-0.161.1%2B26.2.jar"
+        "https://cdn.modrinth.com/data/P7dR8mSH/versions/DObWGuFb/fabric-api-0.161.2%2B26.2.jar"
       ],
       "env": {
         "client": "required",
         "server": "required"
       },
-      "fileSize": 2574576,
+      "fileSize": 2574552,
       "hashes": {
-        "sha1": "e9103a5da4ab3848d7b881c19b42ef6750cc6679",
-        "sha512": "621b358bee5b9ffd09d70f8a540d78a2383bd3accff0345b1adb9596ea6364fd55aa420ee7624375b2904423e0bcca71c7e5f5776c29fcc1bf8a7a0495b55444"
+        "sha1": "8f9e9b7263127296ff1c607b3944138599ce9919",
+        "sha512": "65591eb493e3061a1b1a626ccd97af6f40cf7d5884eea1a7ec98200b026028090ab9b922ad1f4287a1e4ada213979f928467dc474ad70e655c1a48ef462f8271"
       },
-      "path": "mods/fabric-api-0.161.1+26.2.jar"
+      "path": "mods/fabric-api-0.161.2+26.2.jar"
     },
     {
       "downloads": [
@@ -217,7 +217,7 @@
     },
     {
       "downloads": [
-        "https://cdn.modrinth.com/data/XeEZ3fK2/versions/jnnLKg4q/freecam-fabric-1.6.0%2Bmc26.2.jar"
+        "https://cdn.modrinth.com/data/XeEZ3fK2/versions/WgprcQku/freecam-fabric-1.6.1%2Bmc26.2.jar"
       ],
       "env": {
         "client": "required",
@@ -225,10 +225,10 @@
       },
       "fileSize": 2010178,
       "hashes": {
-        "sha1": "f63609c1ebdc1d61826fc7c15ab7a53aa76dd755",
-        "sha512": "2771409a452631ab493eae5e36b2b082e3fccb67845949574f1dc51014a29f11f4623a41d969f4f928c169962059948a0bc91d11447e537fdcb95fdc01277161"
+        "sha1": "9a71c2f5ee0f784dd959b7bfc64c93e45864d44c",
+        "sha512": "6cecbbfd501c6d12b1a93725bb7f7e1fcc691ccf4f58731ab2a7d5bfe42543865cc1fc44e2bc62c264b63244a3438dd13966f7d6a115edd03d765b96a8dd5640"
       },
-      "path": "mods/freecam-fabric-1.6.0+mc26.2.jar.disabled"
+      "path": "mods/freecam-fabric-1.6.1+mc26.2.jar.disabled"
     },
     {
       "downloads": [
@@ -247,18 +247,33 @@
     },
     {
       "downloads": [
-        "https://cdn.modrinth.com/data/5ZwdcRci/versions/pMWERcSu/ImmediatelyFast-Fabric-1.16.5%2B26.2.jar"
+        "https://cdn.modrinth.com/data/1A2mKfBx/versions/9AogwMDM/HypixelModAPI-1.0.3%2Bbuild.1%2Bmc26.1.jar"
+      ],
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "fileSize": 94311,
+      "hashes": {
+        "sha1": "18090e9696ba704904b57f471c71423cef5997ef",
+        "sha512": "fbbbb1b8460e19661b93dc1d3b51f3d79f69b4e3b12825e595ce8d1c866df4cd00f9903c9c0533d2d2784201c46012c4a59862ba185ffd9ce2ccedc4f14638b1"
+      },
+      "path": "mods/HypixelModAPI-1.0.3+build.1+mc26.1.jar"
+    },
+    {
+      "downloads": [
+        "https://cdn.modrinth.com/data/5ZwdcRci/versions/PzdmDwx6/ImmediatelyFast-Fabric-1.16.6%2B26.2.jar"
       ],
       "env": {
         "client": "required",
         "server": "required"
       },
-      "fileSize": 100500,
+      "fileSize": 108472,
       "hashes": {
-        "sha1": "0286260261591fe77ba0d332d5d5a2d2e868c2c6",
-        "sha512": "5836b089072c0fd796613d42c3bd01c7e401b6ad53de80328bb9d74d585de9be0ff0cfc4d6ffa1ed41008750573b0525eff8c064162a2f724ad16817a8fdaf22"
+        "sha1": "6b38eaad1e168843c278ced01b9b12ba60509dec",
+        "sha512": "dc7950874ae3451af60e279292d60d87050744cfb730155dfa66e161b8fc3365351d99139d39f27606394f218616a6c3a26dd968725a00cc44f1b8ca3f54ea44"
       },
-      "path": "mods/ImmediatelyFast-Fabric-1.16.5+26.2.jar"
+      "path": "mods/ImmediatelyFast-Fabric-1.16.6+26.2.jar"
     },
     {
       "downloads": [
@@ -412,48 +427,48 @@
     },
     {
       "downloads": [
-        "https://cdn.modrinth.com/data/y6DuFGwJ/versions/peWo4EmW/skyblocker-6.12.0-beta.1%2B26.2.jar"
+        "https://cdn.modrinth.com/data/y6DuFGwJ/versions/IIt5Crse/skyblocker-6.12.0-beta.2%2B26.2.jar"
       ],
       "env": {
         "client": "required",
         "server": "unsupported"
       },
-      "fileSize": 20009824,
+      "fileSize": 20011976,
       "hashes": {
-        "sha1": "9e0d9813049c92fe3eb6d1ea601021b29e699980",
-        "sha512": "c92d92e92be706472a46aba726ce2062d01a6e723ba764bca0c60d133e2c71139f1e15fdb8da8d9960fec69560af53c5d798ddc86aa1e6ecf7bd9d29162365c7"
+        "sha1": "9a6f120baddf6a6e9137749f03fb080e5b35eef6",
+        "sha512": "75a1767d234a0620ada104569c7c74c1ebcc950bafb49ba940fd90ba332cab1cc0a1a6480f47282b9f920f21cfdaf2f9e3533f321450acfc0455450170eb07c6"
       },
-      "path": "mods/skyblocker-6.12.0-beta.1+26.2.jar"
+      "path": "mods/skyblocker-6.12.0-beta.2+26.2.jar"
     },
     {
       "downloads": [
-        "https://cdn.modrinth.com/data/8yqXwFLl/versions/CZbywuPN/SkyBlockPv-1.10.0-26.2.jar"
+        "https://cdn.modrinth.com/data/8yqXwFLl/versions/3KqYO7C4/SkyBlockPv-1.10.1-26.2.jar"
       ],
       "env": {
         "client": "required",
         "server": "unsupported"
       },
-      "fileSize": 11367144,
+      "fileSize": 11898984,
       "hashes": {
-        "sha1": "1af3624a3799c5d0a13a56d88ce5bf92ca6aef4a",
-        "sha512": "63176e7a5713ea280ca86e4fac62a86f1c78e36cc921f82240dac8b1bf4a85f8f12a544b38208e206a1cca8871a45f2a72f18736ec4909a2dce65b2b4e906287"
+        "sha1": "9c44010d14d98b5f27beba8f5b30ddb76e7ac7af",
+        "sha512": "c1ccd8b35b780c8ae2d74adf1d8f3d91912ef677342fd80c3f0a1d528de635a392f12e105a9ecbc941e2f9a285ac61715674cabf2c6749333fc32b1c09d2d882"
       },
-      "path": "mods/SkyBlockPv-1.10.0-26.2.jar"
+      "path": "mods/SkyBlockPv-1.10.1-26.2.jar"
     },
     {
       "downloads": [
-        "https://cdn.modrinth.com/data/byNkmv5G/versions/iZCjBtg3/SkyHanni-9.8.0-mc26.2.jar"
+        "https://cdn.modrinth.com/data/byNkmv5G/versions/Ie4ww8fi/SkyHanni-9.9.0-mc26.2.jar"
       ],
       "env": {
         "client": "required",
         "server": "unsupported"
       },
-      "fileSize": 29569600,
+      "fileSize": 29187749,
       "hashes": {
-        "sha1": "18a72a75f79f597c1d63d9dbbf398ffe48cf5089",
-        "sha512": "d19b307ab307fe6361b642a58c6253a9023f13027798a4748c8f521d498af1e6955cefa1d97970a883902bf6f2a42dcb00d4f1a99cfd6693fdb372b4b237da51"
+        "sha1": "a1b6c937f07bc700753f8bc36e0e05405af7ae60",
+        "sha512": "60e83ea877b7afa8c94e559a60f9428ae308af9f5f320c46bb71d798e105d953295a3868e113878c203a9ae82dd24d5cb529f428eb2246819d4ea07ca770bda0"
       },
-      "path": "mods/SkyHanni-9.8.0-mc26.2.jar"
+      "path": "mods/SkyHanni-9.9.0-mc26.2.jar"
     },
     {
       "downloads": [

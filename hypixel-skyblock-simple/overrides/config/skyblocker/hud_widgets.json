@@ -1,6 +1,6 @@
 {
   "configs": {
-    "combat_1": {
+    "mining_1": {
       "hud": {
         "widgets": {}
       },
@@ -11,7 +11,29 @@
         "widgets": {}
       }
     },
-    "hub": {
+    "safari": {
+      "hud": {
+        "widgets": {}
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "foraging_1": {
+      "hud": {
+        "widgets": {}
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "combat_1": {
       "hud": {
         "widgets": {}
       },
@@ -33,40 +55,7 @@
         "widgets": {}
       }
     },
-    "mineshaft": {
-      "hud": {
-        "widgets": {}
-      },
-      "tab": {
-        "widgets": {}
-      },
-      "secondary_tab": {
-        "widgets": {}
-      }
-    },
-    "garden": {
-      "hud": {
-        "widgets": {}
-      },
-      "tab": {
-        "widgets": {}
-      },
-      "secondary_tab": {
-        "widgets": {}
-      }
-    },
     "crimson_isle": {
-      "hud": {
-        "widgets": {}
-      },
-      "tab": {
-        "widgets": {}
-      },
-      "secondary_tab": {
-        "widgets": {}
-      }
-    },
-    "combat_3": {
       "hud": {
         "widgets": {}
       },
@@ -104,29 +93,7 @@
         "widgets": {}
       }
     },
-    "fishing_1": {
-      "hud": {
-        "widgets": {}
-      },
-      "tab": {
-        "widgets": {}
-      },
-      "secondary_tab": {
-        "widgets": {}
-      }
-    },
-    "mining_2": {
-      "hud": {
-        "widgets": {}
-      },
-      "tab": {
-        "widgets": {}
-      },
-      "secondary_tab": {
-        "widgets": {}
-      }
-    },
-    "mining_3": {
+    "dungeon_hub": {
       "hud": {
         "widgets": {}
       },
@@ -148,7 +115,62 @@
         "widgets": {}
       }
     },
-    "foraging_1": {
+    "fishing_1": {
+      "hud": {
+        "widgets": {}
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "dynamic": {
+      "hud": {
+        "widgets": {}
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "hub": {
+      "hud": {
+        "widgets": {}
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "rift": {
+      "hud": {
+        "widgets": {}
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "mining_3": {
+      "hud": {
+        "widgets": {}
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "combat_3": {
       "hud": {
         "widgets": {}
       },
@@ -170,7 +192,7 @@
         "widgets": {}
       }
     },
-    "dark_auction": {
+    "farming_1": {
       "hud": {
         "widgets": {}
       },
@@ -208,7 +230,7 @@
         "widgets": {}
       }
     },
-    "mining_1": {
+    "garden": {
       "hud": {
         "widgets": {}
       },
@@ -219,18 +241,7 @@
         "widgets": {}
       }
     },
-    "safari": {
-      "hud": {
-        "widgets": {}
-      },
-      "tab": {
-        "widgets": {}
-      },
-      "secondary_tab": {
-        "widgets": {}
-      }
-    },
-    "farming_1": {
+    "dark_auction": {
       "hud": {
         "widgets": {}
       },
@@ -270,7 +281,7 @@
         "widgets": {}
       }
     },
-    "rift": {
+    "mining_2": {
       "hud": {
         "widgets": {}
       },
@@ -281,18 +292,7 @@
         "widgets": {}
       }
     },
-    "dungeon_hub": {
-      "hud": {
-        "widgets": {}
-      },
-      "tab": {
-        "widgets": {}
-      },
-      "secondary_tab": {
-        "widgets": {}
-      }
-    },
-    "dynamic": {
+    "mineshaft": {
       "hud": {
         "widgets": {}
       },

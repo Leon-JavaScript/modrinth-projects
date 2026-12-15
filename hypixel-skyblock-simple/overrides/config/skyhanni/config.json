@@ -24,173 +24,6 @@
         "markSpecialPersons": false
       }
     },
-    "customScoreboard": {
-      "enabled": false,
-      "scoreboardEntries": [
-        "TITLE",
-        "LOBBY_CODE",
-        "EMPTY_LINE",
-        "DATE",
-        "TIME",
-        "ISLAND",
-        "PLAYER_AMOUNT",
-        "LOCATION",
-        "VISITING",
-        "PROFILE",
-        "EMPTY_LINE2",
-        "PURSE",
-        "MOTES",
-        "BANK",
-        "BITS",
-        "COPPER",
-        "SOWDUST",
-        "GEMS",
-        "HEAT",
-        "COLD",
-        "NORTH_STARS",
-        "SOULFLOW",
-        "EMPTY_LINE3",
-        "EVENTS",
-        "COOKIE",
-        "QUIVER",
-        "POWER",
-        "TUNING",
-        "EMPTY_LINE4",
-        "OBJECTIVE",
-        "SLAYER",
-        "POWDER",
-        "MAYOR",
-        "PARTY",
-        "FOOTER",
-        "EXTRA"
-      ],
-      "display": {
-        "alignment": {
-          "horizontalAlignment": "RIGHT",
-          "verticalAlignment": "CENTER",
-          "margin": 0
-        },
-        "arrow": {
-          "arrowAmountDisplay": "NUMBER",
-          "colorArrowAmount": false
-        },
-        "chunkedStats": {
-          "chunkedStats": [
-            "PURSE",
-            "MOTES",
-            "BANK",
-            "BITS",
-            "COPPER",
-            "SOWDUST",
-            "GEMS",
-            "HEAT",
-            "COLD",
-            "NORTH_STARS"
-          ],
-          "maxStatsPerLine": 3
-        },
-        "events": {
-          "eventEntries": [
-            "VOTING",
-            "SERVER_CLOSE",
-            "DUNGEONS",
-            "KUUDRA",
-            "DOJO",
-            "DARK_AUCTION",
-            "JACOB_CONTEST",
-            "JACOB_MEDALS",
-            "GALATEA",
-            "TRAPPER",
-            "GARDEN",
-            "FLIGHT_DURATION",
-            "NEW_YEAR",
-            "WINTER",
-            "SPOOKY",
-            "BROODMOTHER",
-            "MINING_EVENTS",
-            "DAMAGE",
-            "MAGMA_BOSS",
-            "CARNIVAL",
-            "RIFT",
-            "ESSENCE",
-            "ACTIVE_TABLIST_EVENTS",
-            "REDSTONE",
-            "SAFARI"
-          ],
-          "showAllActiveEvents": true
-        },
-        "maxwell": {
-          "showMagicalPower": true,
-          "compactTuning": false,
-          "tuningAmount": 2
-        },
-        "mayor": {
-          "showMayorPerks": true,
-          "showTimeTillNextMayor": true,
-          "showExtraMayor": true
-        },
-        "party": {
-          "maxPartyList": 4,
-          "showPartyEverywhere": false,
-          "showPartyLeader": true
-        },
-        "titleAndFooter": {
-          "alignTitle": "CENTER",
-          "customTitle": "\u0026\u00266\u0026\u0026lSKYBLOCK",
-          "useCustomTitle": true,
-          "useCustomTitleOutsideSkyBlock": false,
-          "alignFooter": "LEFT",
-          "customFooter": "\u0026\u0026ewww.hypixel.net",
-          "customAlphaFooter": "\u0026\u0026ealpha.hypixel.net"
-        },
-        "hideVanillaScoreboard": false,
-        "showNumberDifference": false,
-        "useCustomLines": true,
-        "showUnclaimedBits": false,
-        "showMaxIslandPlayers": true,
-        "powderDisplay": "AVAILABLE",
-        "numberFormat": "LONG",
-        "numberDisplayFormat": "TEXT_COLOR_NUMBER",
-        "skyblockTime24hFormat": false,
-        "skyblockTimeExactMinutes": false,
-        "dateInLobbyCode": true,
-        "dateFormat": "US_SLASH_MMDDYYYY",
-        "lineSpacing": 10,
-        "textAlignment": "LEFT",
-        "showProfileName": false,
-        "cacheScoreboardOnIslandSwitch": false
-      },
-      "background": {
-        "enabled": true,
-        "color": "0:80:0:0:0",
-        "borderSize": 5,
-        "roundedCornerSmoothness": 10,
-        "outline": {
-          "enabled": false,
-          "thickness": 5,
-          "blur": 0.7,
-          "colorTop": "0:255:175:89:255",
-          "colorBottom": "0:255:127:237:255"
-        },
-        "useCustomBackgroundImage": false,
-        "customBackgroundImageOpacity": 100
-      },
-      "informationFiltering": {
-        "hideEmptyLines": true,
-        "hideConsecutiveEmptyLines": true,
-        "hideEmptyLinesAtTopAndBottom": true,
-        "hideIrrelevantLines": true
-      },
-      "unknownLinesWarning": true,
-      "position": {
-        "x": 10,
-        "y": 80,
-        "scale": 1.0,
-        "centerX": false,
-        "centerY": true,
-        "ignoreCustomScale": false
-      }
-    },
     "chroma": {
       "enabled": true,
       "chromaSize": 30.0,
@@ -655,7 +488,7 @@
     },
     "widenConfig": false,
     "titlePosition": {
-      "x": 217,
+      "x": 241,
       "y": 160,
       "scale": 1.0,
       "centerX": false,
@@ -679,9 +512,9 @@
   },
   "garden": {
     "skyMart": {
-      "copperPrice": false,
+      "brassPrice": false,
       "itemScale": 1.0,
-      "copperPricePos": {
+      "brassPricePos": {
         "x": 211,
         "y": 132,
         "scale": 1.0,
@@ -727,8 +560,8 @@
       "inventory": {
         "showPrice": true,
         "exactAmountAndTime": true,
-        "copperPrice": true,
-        "copperTime": false,
+        "brassPrice": true,
+        "brassTime": false,
         "experiencePrice": false
       },
       "rewardWarning": {
@@ -752,9 +585,9 @@
           "FAST_FOOD_BARN_SKIN",
           "JELLY_GREENHOUSE_SKIN"
         ],
-        "coinsPerCopperPrice": 2800,
-        "preventRefusingCopper": true,
-        "preventAcceptingCopper": true,
+        "coinsPerBrassPrice": 2800,
+        "preventRefusingBrass": true,
+        "preventAcceptingBrass": true,
         "coinsLossThreshold": 150000,
         "preventRefusingLowLoss": false,
         "preventAcceptingHighLoss": true,
@@ -1051,10 +884,10 @@
       "excludeBarn": true,
       "attack": "key.mouse.left",
       "useItem": "key.mouse.right",
-      "left": "key.keyboard.left",
-      "right": "key.keyboard.right",
-      "forward": "key.keyboard.up",
-      "back": "key.keyboard.down",
+      "left": "key.keyboard.a",
+      "right": "key.keyboard.d",
+      "forward": "key.keyboard.w",
+      "back": "key.keyboard.s",
       "jump": "key.keyboard.space",
       "sneak": "key.keyboard.left.shift"
     },
@@ -3857,6 +3690,27 @@
       "slayerLineWidth": 3,
       "highlightEggSacs": true,
       "eggSacHighlightColor": "0:120:255:255:0"
+    },
+    "wolf": {
+      "highlight": true,
+      "highlightColor": "0:255:0:255:255",
+      "line": {
+        "line": false,
+        "color": "0:255:0:255:0",
+        "width": 3
+      },
+      "bloodfrenzyDisplay": true,
+      "bloodfrenzyPosition": {
+        "x": 10,
+        "y": 200,
+        "scale": 1.0,
+        "centerX": false,
+        "centerY": true,
+        "ignoreCustomScale": false
+      },
+      "bloodfrenzyAlert": false,
+      "bloodfrenzyAlertStacks": 5,
+      "muteWolfRepellent": false
     },
     "endermen": {
       "beacon": {
@@ -7082,29 +6936,8 @@
     "graphEditorTutorialAcknowledged": false,
     "harvestFeastStorage": {
       "harvestFeastSendingAsked": true,
-      "storedHarvestFeastData": {
-        "year": 531,
-        "month": 1,
-        "complete": true,
-        "current": [
-          "Carrot",
-          "Mushroom",
-          "Wheat",
-          "Wild Rose"
-        ],
-        "next": {
-          "Cactus": 1796904900,
-          "Cocoa Beans": 1796942100,
-          "Melon": 1796942100,
-          "Nether Wart": 1796904900,
-          "Potato": 1796904900,
-          "Pumpkin": 1796904900,
-          "Moonflower": 1796942100
-        },
-        "isGrandFeast": true
-      },
-      "lastHarvestFeastSubmitYear": 530,
-      "lastHarvestFeastSubmitMonth": 12
+      "lastHarvestFeastSubmitYear": 0,
+      "lastHarvestFeastSubmitMonth": 0
     },
     "trackerDisplayModes": {
       "Diana Profit Tracker": "MAYOR",
@@ -7115,5 +6948,5 @@
     "reminders": {},
     "testRenderablePositions": {}
   },
-  "lastVersion": 149
+  "lastVersion": 151
 }

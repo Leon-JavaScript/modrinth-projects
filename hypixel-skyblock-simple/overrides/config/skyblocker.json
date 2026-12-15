@@ -335,6 +335,7 @@
     "hideSoulweaverSkulls": true,
     "dungeonMap": {
       "enableMap": true,
+      "showScoreMap": false,
       "fancyMap": true,
       "showSelfHead": true,
       "showRoomLabels": true,
